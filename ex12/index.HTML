@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midias em HTML5</title>
+</head>
+<body>
+    <h1>Imagem dinâmicas.</h1>
+    <p>tente abrir esses sites em varios dispositivos diferentes ou simplesmente aumente e diminua o tamanho do seu navegador.</p>
+    <picture>
+        <source media="(max-width: 750px)" srcset="imagens/fotoP.png.png" type="Image/png">
+        <source media="(max-width: 1050px)" srcset="imagens/fotoM.png.png" type="image/png">
+        <img src="imagens/fotoG.png.png" alt="Imagem flexivel.">
+    </picture>
+    <h1>Reproduzindo audio.</h1>
+    <p>Vamos aprender a reproduzir audio em HTML5</p>
+    <audio src="midia/happymistake.mp3" controls autoplay></audio>
+    <!-- o atributo controls cria os controles de play, pause, volume e barra de progresso. o atributo autoplay faz com que o audio inicie automaticamente. mp3, wav, ogg-->
+     <audio preload="auto"
+     source src="midia/guanacast.mp3" type="audio/mpeg">
+     <source src="midia/guanacast.ogg" type="audio/ogg">
+     <source src="midia/guanacast.wav" type="audio/wav">
+     <p>infelizmente seu navegador não consegue reproduzir áudio. <a href="midia/guanacast.mp3" clique aqui para baixar o arquivo em MP3.></a></p>
+     ></audio>
+     <br><audio src="midia/Window Shopping - Jeremy Black.mp3" controls autoplay></audio>
+     <br><audio src="midia/Summer Shower - Quincas Moreira.mp3" controls autoplay></audio>
+     <br><audio src="midia/Without A Sound - Letter Box.mp3" controls autoplay></audio>
+</body>
+</html>
